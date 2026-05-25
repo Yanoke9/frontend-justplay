@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-brand-primary: #245E55;    /* Tea (Warna Utama/Aksen) */
+  --color-brand-secondary: #EAE4DA;  /* Seashell (Warna Latar/Background) */
+  --color-brand-dark: #1D1D1B;       /* Muted Black (Warna Teks Utama) */
+
+  /* Semantic Colors */
+  --color-success: #22c55e;
+  --color-danger: #ef4444;
+}
